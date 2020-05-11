@@ -3,19 +3,19 @@ Su principal uso es convertir a String (es decir, a una cadena de texto) cualqui
 
 ## Se encuentra definido en la clase Object como:
 
- public class Object {
+   public class Object {
 
-    ...
+      ...
 
-    public String toString() {
+      public String toString() {
 
-      return ...;
+        return ...;
 
-    }
+      }
 
-    ...
+      ...
 
- }
+   }
 
 ## Es utilizado por el sistema cuando se concatena un objeto con un string, por ejemplo:
 
@@ -25,13 +25,13 @@ Su principal uso es convertir a String (es decir, a una cadena de texto) cualqui
 
 ## Una redefinición útil del método toString para la clase Coordenada podría ser:
 
-** @Override**
+**@Override**
 
- public String toString() {
+   public String toString() {
 
-   return "(" + x + "," + y + ")";
+     return "(" + x + "," + y + ")";
 
- }
+   }
 
 ## Con esta redefinición el segmento de código
 
@@ -42,3 +42,20 @@ Su principal uso es convertir a String (es decir, a una cadena de texto) cualqui
 * produciría la salida:
 
    Coord:(1,2)
+
+## También existe un método toString para los arrays
+* Definido en java.util.Arrays:
+
+     int[] a = {4,30,-5,0,23,-7};
+
+     System.out.println("a:" + Arrays.toString(a));
+    
+     // muestra "a:[4, 30, -5, 0, 23, -7]"
+
+* En java.util.Arrays existen más métodos para trabajar con
+arrays: sort, fill, copyOf, equals, …
+
+## **Bibliografía**
+
+* Aldea, M., González, M., & López, P. Métodos de Programación.
+* Berenguer, M. C. (2019a, marzo 22). Aprende a utilizar el método toString() en Java. Recuperado de https://javautodidacta.es/metodo-tostring-java/
