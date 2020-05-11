@@ -24,6 +24,7 @@ Su principal uso es convertir a String (es decir, a una cadena de texto) cualqui
 * por defecto retorna un string con el nombre de la clase y la dirección de memoria que ocupa el objeto
 
 ## Una redefinición útil del método toString para la clase Coordenada podría ser:
+El @Override hace uso de la sintaxis de comentarios en Java. Esta oración le permite al compilador de Java saber que deseas anular un método existente de una clase primaria,  este solo funciona para funciones publicas y protejidas.
 
 **@Override**
 
